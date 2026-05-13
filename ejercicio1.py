@@ -2,22 +2,23 @@ opcion = "si"
 
 while opcion == "si":
 
-    estudi = input("Nombre del estudiante: ")
+    estudiante = input("Nombre del estudiante: ")
 
     total = 0
 
+    
     for x in range(1, 6):
-        calificacion = float(input("Ingrese la nota: "))
+        calificacion = float(input(f"Ingrese la nota {x}: "))
         total += calificacion
 
-    prom = total / 5
+    promedio = total / 5
 
-    print("Nombre:", estudi)
-    print("Promedio final:", prom)
+    print("Nombre:", estudiante)
+    print("Promedio final:", promedio)
 
-    if prom >= 4.5:
+    if promedio >= 4.5:
         print("Desempeño: Excelente")
-    elif prom >= 3:
+    elif promedio >= 3:
         print("Desempeño: Aprobado")
     else:
         print("Desempeño: Reprobado")
